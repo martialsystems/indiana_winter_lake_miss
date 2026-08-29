@@ -1,0 +1,11 @@
+{
+  "engine": "graphforge",
+  "github": "martialsystems/graphforge",
+  "track": "main",
+  "remote": "origin",
+  "min_version": "0.6.0",
+  "policy": "report_only",
+  "local_candidates": ["~/graphforge"],
+  "require_product_laws": true,
+  "note": "Winter miss: NDJFM only, no p_sfha, spatial holdout, RadarOnly fetch-or-stop, miss map is not water, not an inches model. Verify-before-done is the finish gate."
+}
