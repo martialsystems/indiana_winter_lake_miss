@@ -15,6 +15,8 @@ Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef
 
 Holdout wet n=8291 (189 stations). 12Z 24h vs 7am local; volunteer QC.
 
+Residual: CoCoRaHS winter dailies are observer liquid equivalent.
+
 ![Figure 1. Miss map](logs/in_live/miss_map.png)
 
 Figure 1. Held-out wet-day miss rate, not water. NDJFM. 12Z 24h vs 7am local; volunteer QC.

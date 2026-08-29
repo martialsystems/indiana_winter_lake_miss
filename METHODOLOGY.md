@@ -18,7 +18,7 @@ Lake sector: lat >= 41.3 and lon <= -86.8. Unchanged from the JJA miss tree.
 
 Live holdout: lake 0.391 vs 0.375 (n=1230 vs 7061). JJA was 0.375 vs 0.379. Union 0.377. Still a small bump, not a jump. Do not chase 0.016. HGB does not beat prevalence enough to call a predictor.
 
-CoCoRaHS daily is the label, including melted snow when observers report it.
+Residual: CoCoRaHS winter dailies are observer liquid equivalent.
 
 ## Features
 

@@ -19,6 +19,8 @@ def test_readme_opens_with_the_question() -> None:
     assert "indiana_radar_miss" in text
     assert "0.375 vs 0.379" in text
     assert "0.391 vs 0.375" in text
+    assert "small bump, not a jump" in text
+    assert "liquid equivalent" in text
     assert "8291" in text
     assert "66b896b0a4a0b8cba2b478aef64312f3" in text
     assert "d68a0bd0c0b6cc12749db4c40330e538" in text
