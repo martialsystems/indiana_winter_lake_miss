@@ -10,7 +10,7 @@ GaugeCorr stays out. Amount table `ac36f0f` and JJA miss `1416da1` stay frozen. 
 
 Parent amount: https://github.com/martialsystems/indiana_cocorahs_mrms  
 JJA miss: https://github.com/martialsystems/indiana_radar_miss  
-Write-up: https://gist.github.com/martialsystems/d68a0bd0c0b6cc12749db4c40330e538  
+Write-up: https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c  
 Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
 
 Holdout wet n=8291 (189 stations). 12Z 24h vs 7am local; volunteer QC.

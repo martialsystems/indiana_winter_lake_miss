@@ -23,7 +23,7 @@ def test_readme_opens_with_the_question() -> None:
     assert "liquid equivalent" in text
     assert "8291" in text
     assert "66b896b0a4a0b8cba2b478aef64312f3" in text
-    assert "d68a0bd0c0b6cc12749db4c40330e538" in text
+    assert "b5f900aad37487bb8c0206a321c1ed5c" in text
     assert ".github/blob/main/RESEARCH.md" not in text
     assert "RadarOnly" in text
     assert "CoCoRaHS" in text
