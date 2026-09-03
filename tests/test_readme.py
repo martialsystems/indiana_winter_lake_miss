@@ -17,6 +17,17 @@ def test_readme_opens_with_the_question() -> None:
     assert "1416da1" in text
     assert "indiana_cocorahs_mrms" in text
     assert "indiana_radar_miss" in text
+    assert "Radar vs rain gauges" in text
+    assert "Summer radar misses" in text
+    assert "indiana__cocorahs__mrms" not in text
+    assert "Parent: [![" not in text
+    assert any(
+        "[![Radar vs rain gauges]" in line
+        and "[![Summer radar misses]" in line
+        and "[![Precip writeup]" in line
+        and "[![Open the research console]" in line
+        for line in text.splitlines()
+    )
     assert "0.375 vs 0.379" in text
     assert "0.391 vs 0.375" in text
     assert "small bump, not a jump" in text
