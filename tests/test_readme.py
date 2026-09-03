@@ -21,20 +21,15 @@ def test_readme_opens_with_the_question() -> None:
     assert "Summer radar misses" in text
     assert "indiana__cocorahs__mrms" not in text
     assert "Parent: [![" not in text
-    assert any(
-        "[![Radar vs rain gauges]" in line
-        and "[![Summer radar misses]" in line
-        and "[![Precip writeup]" in line
-        and "[![Open the research console]" in line
-        for line in text.splitlines()
-    )
+    assert "Open_the_research_console" not in text
     assert "0.375 vs 0.379" in text
     assert "0.391 vs 0.375" in text
     assert "small bump, not a jump" in text
     assert "liquid equivalent" in text
     assert "8291" in text
-    assert "Open_the_research_console-2e7d32" in text
-    assert "martialsystems.github.io/indiana_wx_pages" in text
+    assert "Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3" in text
+    assert "Open_the_research_console" not in text
+    assert "66b896b0a4a0b8cba2b478aef64312f3" in text
     assert "b5f900aad37487bb8c0206a321c1ed5c" in text
     assert ".github/blob/main/RESEARCH.md" not in text
     assert "RadarOnly" in text

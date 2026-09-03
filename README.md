@@ -8,7 +8,7 @@ Same CoCoRaHS stations and spatial blocks as amount science `ac36f0f`. NDJFM onl
 
 GaugeCorr stays out. Amount table `ac36f0f` and JJA miss `1416da1` stay frozen. Rain-stage stays frozen. Maps wait on STN 2026 HWMs. White Lick waits.
 
-[![Radar vs rain gauges](https://img.shields.io/badge/Radar_vs_rain_gauges-2e7d32?style=for-the-badge)](https://github.com/martialsystems/indiana_cocorahs_mrms) [![Summer radar misses](https://img.shields.io/badge/Summer_radar_misses-2e7d32?style=for-the-badge)](https://github.com/martialsystems/indiana_radar_miss) [![Precip writeup](https://img.shields.io/badge/Precip_writeup-2e7d32?style=for-the-badge)](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c) [![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
+[Radar vs rain gauges](https://github.com/martialsystems/indiana_cocorahs_mrms) [Summer radar misses](https://github.com/martialsystems/indiana_radar_miss) [Precip writeup](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c)
 
 Holdout wet n=8291 (189 stations). 12Z 24h vs 7am local; volunteer QC.
 
@@ -66,3 +66,5 @@ Do not use stock `/usr/bin/python3 -m pytest`. HTTP 404 or empty CoCoRaHS stops 
 | [CHECKLIST.md](CHECKLIST.md) | Operator list |
 | `src/radmiss/` | Pair, labels, spatial split, rates, miss map |
 | `missforge/` | GraphForge pin: NDJFM only |
+
+Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
