@@ -118,8 +118,10 @@ BIAS_MAP_PAD_DEG = 0.18
 LIVE_MISS_SUBTITLE = (
     "Held-out wet-day miss rate, not water. NDJFM. 12Z 24h vs 7am local; volunteer QC."
 )
+JJA_PARENT_LAKE_RATE = 0.375
+JJA_PARENT_NOT_LAKE_RATE = 0.379
 LIVE_FACTORS_SUBTITLE = (
-    "Winter lake 0.391 vs 0.375. JJA was 0.375 vs 0.379. "
+    "Winter lake 0.391 vs 0.375. JJA parent lock 0.375 vs 0.379. "
     "Still a small bump, not a jump. Not a new QPE."
 )
 FIXTURE_MISS_SUBTITLE = (

@@ -16,11 +16,11 @@ Residual: CoCoRaHS winter dailies are observer liquid equivalent.
 
 ![Figure 1. Miss map](logs/in_live/miss_map.png)
 
-Figure 1. Held-out wet-day miss rate, not water. NDJFM. 12Z 24h vs 7am local; volunteer QC.
+Figure 1. Held-out wet-day miss rate, not water. NDJFM. Lake sector marked. 12Z 24h vs 7am local; volunteer QC.
 
 ![Figure 2. Lake vs rest](logs/in_live/miss_factors.png)
 
-Figure 2. Winter lake 0.391 vs 0.375. JJA was 0.375 vs 0.379. Still a small bump, not a jump. Not a new QPE.
+Figure 2. Lake pair first. Winter lake 0.391 vs 0.375. JJA parent lock 0.375 vs 0.379. Still a small bump, not a jump. Not a new QPE.
 
 ## Live rates (held-out wet days)
 
